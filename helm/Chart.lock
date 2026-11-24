@@ -10,6 +10,6 @@ dependencies:
   version: 0.0.0-rc.48
 - name: onecx-document-ui
   repository: oci://ghcr.io/onecx/charts
-  version: 0.0.0-rc.53
-digest: sha256:e9104a012416365c70212c503e19d1ed6b24cdd44500ed0a0f2c42c6a3ea82b4
-generated: "2026-11-19T13:33:22.535116128Z"
+  version: 0.0.0-rc.54
+digest: sha256:d9bc66c54ca37122a1376339fe8579712e0ae6c2c9b13d59e432bd701b76e3c6
+generated: "2026-11-24T18:45:17.645476463Z"
