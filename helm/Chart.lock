@@ -4,12 +4,12 @@ dependencies:
   version: 0.4.0
 - name: onecx-document-svc
   repository: oci://ghcr.io/onecx/charts
-  version: 0.0.0-rc.51
+  version: 0.0.0-rc.54
 - name: onecx-document-bff
   repository: oci://ghcr.io/onecx/charts
   version: 0.0.0-rc.51
 - name: onecx-document-ui
   repository: oci://ghcr.io/onecx/charts
   version: 0.0.0-rc.55
-digest: sha256:fc86b4209a7767d094ff9c0eaa9d3d6d8bbfc4f55fc17a791b00cf757907ee78
-generated: "2026-12-03T11:02:27.63341997Z"
+digest: sha256:a71b12230189e7abc7f607ef245778f24e28ad58de405b5858e70e184e0c009e
+generated: "2026-12-03T12:28:34.668700432Z"
