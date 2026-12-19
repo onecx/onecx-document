@@ -7,9 +7,9 @@ dependencies:
   version: 0.0.0-rc.59
 - name: onecx-document-bff
   repository: oci://ghcr.io/onecx/charts
-  version: 0.0.0-rc.56
+  version: 0.0.0-rc.57
 - name: onecx-document-ui
   repository: oci://ghcr.io/onecx/charts
   version: 0.0.0-rc.59
-digest: sha256:374902ea75a3f989dcb5421fa33b51e4a2e8230b53b5e08e3535ddc03a9ecb12
-generated: "2026-12-18T10:36:57.535474773Z"
+digest: sha256:e046d10265dda3f49997b6da28c8f7ab3f8216b4330e84948047a4bd4ebe22a8
+generated: "2026-12-19T12:55:35.262121991Z"
